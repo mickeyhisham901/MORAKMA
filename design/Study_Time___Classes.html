@@ -1,0 +1,303 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مُراكمة — أوقات المذاكرة والدروس</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="5f8c1d89e095a6b7===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'streak': '#D97706',
+        'streak-container': '#FEF3C7',
+        'on-streak-container': '#78350F',
+        'success': '#15803D',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'warning-container': '#FFEDD5',
+        'on-warning-container': '#7C2D12',
+        'light-primary': '#00524B',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1B6B63',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#49635F',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#C9E6E0',
+        'light-on-secondary-container': '#1B3531',
+        'light-tertiary': '#703924',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#8D5039',
+        'light-on-tertiary-container': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7FAF8',
+        'light-on-background': '#191C1C',
+        'light-surface': '#F7FAF8',
+        'light-surface-dim': '#D8DBD9',
+        'light-surface-bright': '#F7FAF8',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F4F2',
+        'light-surface-container': '#ECEEED',
+        'light-surface-container-high': '#E6E9E7',
+        'light-surface-container-highest': '#E0E3E1',
+        'light-on-surface': '#191C1C',
+        'light-surface-variant': '#DAE5E2',
+        'light-on-surface-variant': '#3F4947',
+        'light-outline': '#6F7977',
+        'light-outline-variant': '#BEC9C6',
+        'light-inverse-surface': '#2D3130',
+        'light-inverse-on-surface': '#EFF1EF',
+        'light-inverse-primary': '#8BD4CA',
+        'dark-primary': '#8BD4CA',
+        'dark-on-primary': '#003732',
+        'dark-primary-container': '#1B6B63',
+        'dark-on-primary-container': '#9FE9DE',
+        'dark-secondary': '#B0CCC7',
+        'dark-on-secondary': '#1B3531',
+        'dark-secondary-container': '#324C48',
+        'dark-on-secondary-container': '#C9E6E0',
+        'dark-tertiary': '#FFB59B',
+        'dark-on-tertiary': '#53220E',
+        'dark-tertiary-container': '#8D5039',
+        'dark-on-tertiary-container': '#FFD1C2',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101413',
+        'dark-on-background': '#E0E3E1',
+        'dark-surface': '#101413',
+        'dark-surface-dim': '#101413',
+        'dark-surface-bright': '#363A39',
+        'dark-surface-container-lowest': '#0B0F0E',
+        'dark-surface-container-low': '#191C1C',
+        'dark-surface-container': '#1D2020',
+        'dark-surface-container-high': '#272B2A',
+        'dark-surface-container-highest': '#323635',
+        'dark-on-surface': '#E0E3E1',
+        'dark-surface-variant': '#3F4947',
+        'dark-on-surface-variant': '#BEC9C6',
+        'dark-outline': '#889390',
+        'dark-outline-variant': '#3F4947',
+        'dark-inverse-surface': '#E0E3E1',
+        'dark-inverse-on-surface': '#2D3130',
+        'dark-inverse-primary': '#196961',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '28px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Cairo"', 'sans-serif'],
+        'headline': ['"Cairo"', 'sans-serif'],
+        'body': ['"Cairo"', 'sans-serif'],
+        'label': ['"Cairo"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '0px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['17px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface antialiased">
+  <div class="min-h-screen flex flex-col max-w-md mx-auto bg-light-surface dark:bg-dark-surface">
+
+    <!-- رأس الصفحة السياقي -->
+    <header class="sticky top-0 z-20 bg-light-surface dark:bg-dark-surface border-b border-light-outline-variant/40 dark:border-dark-outline-variant/40 px-page-margin py-gutter-md flex flex-col gap-gutter-sm">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <button type="button" aria-label="رجوع" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_forward</span>
+        </button>
+        <span class="font-headline text-headline-sm text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-sm">أوقات المذاكرة والدروس</span>
+        <span class="font-mono text-mono-md tabular-nums text-light-primary dark:text-dark-primary" data-design-text-token="mono-md">3 / 3</span>
+      </div>
+      <div class="w-full h-1.5 rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-high overflow-hidden">
+        <div class="h-full rounded-full bg-light-primary dark:bg-dark-primary" style="width: 100%;"></div>
+      </div>
+    </header>
+
+    <!-- المحتوى الرئيسي -->
+    <main class="flex-1 px-page-margin py-gutter-lg flex flex-col gap-gutter-xl">
+
+      <!-- 1. وقت المذاكرة المتاح ويوم الراحة -->
+      <section aria-labelledby="avail-heading" class="flex flex-col gap-gutter-md">
+        <div>
+          <h1 id="avail-heading" class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-md">وقت المذاكرة المتاح</h1>
+          <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">
+            حدد ساعاتك اليومية، الفترات المتاحة، ويوم الراحة الأسبوعي.
+          </p>
+        </div>
+
+        <div class="bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant/40 dark:border-dark-outline-variant/40 rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between">
+            <span class="font-headline text-headline-sm text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-sm">ساعات المذاكرة يوميًا</span>
+            <span class="font-mono text-mono-lg tabular-nums text-light-primary dark:text-dark-primary" data-design-text-token="mono-lg">5.0 ساعات</span>
+          </div>
+
+          <div class="flex flex-wrap gap-gutter-xs">
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">08:00 – 12:00</span>
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">19:00 – 21:00</span>
+          </div>
+
+          <div class="flex items-center justify-between pt-gutter-xs border-t border-light-outline-variant/30 dark:border-dark-outline-variant/30">
+            <span class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">يوم الراحة الأسبوعي</span>
+            <select aria-label="يوم الراحة الأسبوعي" class="rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface px-gutter-sm py-gutter-xs font-label text-label-md text-light-on-surface dark:text-dark-on-surface">
+              <option selected>الجمعة</option>
+              <option>السبت</option>
+              <option>الأحد</option>
+            </select>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. مواعيد دروسي الخارجية -->
+      <section aria-labelledby="classes-heading" class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <div>
+            <h2 id="classes-heading" class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-md">مواعيد دروسي</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">تُستبعد تلقائيًا من المذاكرة الذاتية</p>
+          </div>
+          <button type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-md bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container font-label text-label-md shrink-0">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
+            <span data-design-text-token="label-md">إضافة موعد</span>
+          </button>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <div class="bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant/40 dark:border-dark-outline-variant/40 rounded-lg p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <div>
+              <span class="font-headline text-headline-sm text-light-on-surface dark:text-dark-on-surface block" data-design-text-token="headline-sm">إنجليزي</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">الأحد · من 4 مساءً إلى 8 مساءً</span>
+            </div>
+            <button type="button" aria-label="حذف موعد الإنجليزي" onclick="this.parentElement.remove()" class="p-gutter-xs text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-error">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">delete</span>
+            </button>
+          </div>
+
+          <div class="bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant/40 dark:border-dark-outline-variant/40 rounded-lg p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <div>
+              <span class="font-headline text-headline-sm text-light-on-surface dark:text-dark-on-surface block" data-design-text-token="headline-sm">برمجة</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">الثلاثاء · من 5 مساءً إلى 7 مساءً</span>
+            </div>
+            <button type="button" aria-label="حذف موعد البرمجة" onclick="this.parentElement.remove()" class="p-gutter-xs text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-error">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">delete</span>
+            </button>
+          </div>
+
+          <div class="bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant/40 dark:border-dark-outline-variant/40 rounded-lg p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <div>
+              <span class="font-headline text-headline-sm text-light-on-surface dark:text-dark-on-surface block" data-design-text-token="headline-sm">عربي</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">الخميس · من 3 مساءً إلى 6 مساءً</span>
+            </div>
+            <button type="button" aria-label="حذف موعد العربي" onclick="this.parentElement.remove()" class="p-gutter-xs text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-error">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">delete</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. الموعد النهائي وتحليل الذكاء الاصطناعي -->
+      <section aria-labelledby="target-heading" class="flex flex-col gap-gutter-md">
+        <h2 id="target-heading" class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-md">الموعد النهائي للمنهج</h2>
+
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <div class="bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant/40 dark:border-dark-outline-variant/40 rounded-lg p-gutter-md flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-md">بداية الخطة</span>
+            <span class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="body-md">5 ديسمبر 2026</span>
+          </div>
+          <div class="bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant/40 dark:border-dark-outline-variant/40 rounded-lg p-gutter-md flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-md">النهاية المستهدفة</span>
+            <span class="font-body text-body-md text-light-primary dark:text-dark-primary" data-design-text-token="body-md">20 ديسمبر 2026</span>
+          </div>
+        </div>
+
+        <!-- تحليل الذكاء الاصطناعي -->
+        <!-- COMPONENT: alert-info -->
+        <div role="alert" data-component-id="alert-info" data-component-type="alert" data-component-variant="info" class="flex items-start gap-gutter-md p-gutter-lg rounded-lg bg-light-secondary-container/60 dark:bg-dark-secondary-container/60 text-light-on-secondary-container dark:text-dark-on-secondary-container border border-light-outline-variant/40 dark:border-dark-outline-variant/40">
+          <span class="material-symbols-outlined text-[20px] shrink-0 mt-0.5 text-light-primary dark:text-dark-primary" aria-hidden="true">auto_awesome</span>
+          <div class="flex-1 min-w-0 flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-primary dark:text-dark-primary" data-design-text-token="label-md">تحليل المنهج بالذكاء الاصطناعي</span>
+            <p class="font-body text-body-md text-pretty" data-design-text-token="body-md">
+              إجمالي المنهج يحتاج إلى 142 ساعة تقريبًا بين الشرح والحل والمراجعة (تقدير قابل للتغيير حسب سرعتك). أنصحك بالمذاكرة 5 ساعات يوميًا لتنهي منهجك قبل الموعد المستهدف بوقت مناسب للمراجعة النهائية.
+            </p>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- زر الإجراء السفلي -->
+    <footer class="mt-auto bg-light-surface dark:bg-dark-surface border-t border-light-outline-variant/40 dark:border-dark-outline-variant/40 px-page-margin py-gutter-md">
+      <!-- COMPONENT: button-primary -->
+      <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-md bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:opacity-90">
+        <span data-design-text-token="label-lg">اعتماد الخطة وإنشاء الجدول</span>
+      </button>
+    </footer>
+
+  </div>
+
+
+</body></html>

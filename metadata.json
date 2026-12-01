@@ -1,0 +1,6 @@
+{
+  "name": "MORAKMA",
+  "description": "MORAKMA (مُراكمة) — Smart study planner and AI syllabus organizer. Organize your time, and we'll handle the plan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
